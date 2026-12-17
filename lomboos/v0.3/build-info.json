@@ -4,6 +4,6 @@
   "cdnUrl": "https://cdn.jsdelivr.net/gh/Playgama/ad-sdk-dist@main/lomboos/v0.3/ads-sdk.js",
   "configId": "default",
   "sourceConfig": "https://ssp.playgama.com/admin/api/site-config/resolve?clid=p_45fe156b-c360-4c08-8b47-1d618effbfb4",
-  "sourceCommit": "8658a09cb44638823588e2d15bab4f333eb610d2",
-  "scriptSha256": "bef62a5530ad68c8c355bc84f6f1e9ce4dc6ed6fbb36d709d89497724aeb3fdb"
+  "sourceCommit": "309322f1d754f6c2e19d8e946801b4077f8e6bdf",
+  "scriptSha256": "465c8e091fdb3534c1964cc12236fe95577bb74c10fc184d6c567000523d6f22"
 }
